@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.0.1] - 2026-12-08
+
+### Bug Fixes
+
+- **deps:** Update tool go (1.27.4 ➔ 1.27.5) (#17)
+
 ## [2.0.0] - 2026-12-04
 
 ### Features
